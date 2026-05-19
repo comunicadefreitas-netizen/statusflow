@@ -51,45 +51,45 @@ Uma plataforma web moderna, rápida e responsiva focada em **acelerar atualizaç
 
 ### Frontend
 - **React 18+** com TypeScript
-- **Next.js 14** para performance
-- **Tailwind CSS** para estilização
+- **Next.js 14** para performance e SSR
+- **Tailwind CSS** para estilização rápida
 - **Socket.io Client** para real-time
 - **Zustand** para state management
 - **React Query** para data fetching
-- **XLSX** para importação
+- **XLSX** para importação de arquivos
 
 ### Backend
 - **Node.js + Express**
-- **PostgreSQL** para dados
+- **PostgreSQL** para dados persistentes
 - **Socket.io** para WebSockets
+- **Multer** para upload de arquivos
 - **JWT** para autenticação
-- **Bull** para filas
 
-## 📁 Estrutura
+## 📁 Estrutura do Projeto
 
 ```
 statusflow/
-├── frontend/
-├── backend/
+├── frontend/              # Aplicação React/Next.js
+├── backend/               # API Node.js/Express
 ├── docker-compose.yml
-└── docs/
+└── README.md
 ```
 
 ## 🚀 Quick Start
 
+### Frontend
 ```bash
-# Frontend
-cd frontend && npm install && npm run dev
-
-# Backend
-cd backend && npm install && npm run dev
+cd frontend
+npm install
+npm run dev
 ```
 
-## 📖 Documentação
-
-- [API Documentation](./docs/API.md)
-- [Database Schema](./docs/DATABASE.md)
-- [Development Guide](./docs/DEVELOPMENT.md)
+### Backend
+```bash
+cd backend
+npm install
+npm run dev
+```
 
 ---
 
